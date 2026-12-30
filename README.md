@@ -53,18 +53,18 @@ report are included as the analytical deliverables.
 ## Project Structure
 
 ```
-mukuru-remittance-analysis/
+Mukuru-Case-Study/
 │
 ├── README.md
 │
 ├── sql/
-│   └── mukuru_analysis.sql          # All SQL queries for Q1 and Q2
+│   └── Mukuru_SQL_Scripts_Phemelo_Sebopelo.sql        # All SQL queries for Q1 and Q2
 │
 ├── excel/
-│   └── Mukuru_Excel_Workings.xlsx   # Calculation workings with live formulas
+│   └── Mukuru_Excel_Workings_Phemelo_Sebopelo.xlsx    # Calculation workings with live formulas
 │
 ├── report/
-│   └── Mukuru_Analysis_Report.docx  # Full findings report with insights
+│   └── Mukuru_Report_Phemelo_Sebopelo_Final.pdf       # Full findings report with insights
 │
 └── assets/
     ├── dashboard_q1.png             # Power BI dashboard — Q1 Paid Orders
